@@ -108,6 +108,6 @@ pip install -r requirements.txt
 ---
 
 ## Author
-** Rupam Pakhira **  
+**Rupam Pakhira**  
 Department of Computer Science & Engineering  
 Indian Institute of Technology, Kharagpur  
